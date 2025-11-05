@@ -1,6 +1,4 @@
-# 🧩 Task 3 — Shikari Inc. Defence Strategy
-
-## ⚙️ Foreword
+#  Task 3 — Shikari Inc. Defence Strategy
 **Shikari Inc.**, an EU-based data centre operator, experienced a cyber incident that exposed data belonging to **Ludens Inc.**, a diagnostics company.  
 Ludens alleged:
 1. **Breach of confidence** — disclosure of commercial and technical know-how.  
@@ -20,7 +18,7 @@ This note outlines **defensive strategies** for Shikari to resist both claims.
 
 ---
 
-## ⚖️ Defensive Strategy
+##  Defensive Strategy
 
 ### 1️⃣ Breach of Confidence Claim
 
@@ -70,14 +68,14 @@ Ludens alleges Shikari violated **GDPR Art. 5(1)(f)** by failing to protect pati
 
 ---
 
-## 💡 Key Learnings
+##  Key Learnings
 - Clearly define **controller–processor responsibilities** in contracts.  
 - Maintain strong cybersecurity documentation to demonstrate diligence.  
 - Public information (e.g., patents) cannot form the basis of confidentiality claims.
 
 ---
 
-## 🌍 Application in Kenya
+##  Application in Kenya
 Under Kenya’s **Data Protection Act (2019)**:
 - Controllers must ensure processors handle data securely.  
 - Processors must act only on documented instructions (similar to Art. 28 GDPR).  
@@ -86,6 +84,6 @@ This promotes accountability and limits liability during data breaches.
 
 ---
 
-## ✅ Conclusion
+##  Conclusion
 Shikari’s defence rests on proving diligence, absence of contractual breach, and clarifying data controller boundaries.  
 Proactive documentation and transparent cooperation with authorities will strengthen its position both legally and reputationally.

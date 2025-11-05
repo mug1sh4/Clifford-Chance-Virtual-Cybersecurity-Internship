@@ -1,12 +1,12 @@
-# 🛡️ Task 2 — GDPR Data Breach Notification
+#  Task 2 — GDPR Data Breach Notification
 
-## 🧩 Problem
+##  Problem
 **Great New Games**, a digital gaming platform, discovered that personal and credit card data of 4,000 customers was publicly accessible for six days due to an unencrypted database.  
 They sought advice on whether this incident triggered a **GDPR breach notification** obligation.
 
 ---
 
-## ⚙️ Analysis
+##  Analysis
 
 ### 1️⃣ Legal Framework
 - **Article 33 GDPR** – Notification to supervisory authority.  
@@ -38,14 +38,14 @@ Failure to notify can result in:
 
 ---
 
-## 💡 Key Learnings
+##  Key Learnings
 - Data breach notification timelines are strict (72 hours).  
 - Transparency and accountability reduce regulatory exposure.  
 - Encryption and regular audits are essential preventive tools.
 
 ---
 
-## 🌍 Application in Kenya
+##  Application in Kenya
 Under Kenya’s **Data Protection Act (2019)** and **Data Protection (General) Regulations 2021**, data controllers must:
 - Report breaches to the **ODPC within 72 hours**.  
 - Notify data subjects where there is a real risk of harm.  

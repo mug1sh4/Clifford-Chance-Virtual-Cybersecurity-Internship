@@ -1,12 +1,12 @@
-# ⚖️ Task 1 — ICO Dawn Raid
+#  Task 1 — ICO Dawn Raid
 
-## 🧩 Problem
+##  Problem
 World Catch Travel, a global online travel company, handles sensitive customer data such as passport and credit card details.  
 The client was concerned about how to respond if the **Information Commissioner’s Office (ICO)** ever carried out a **dawn raid** (an unannounced inspection).
 
 ---
 
-## ⚙️ Analysis
+##  Analysis
 
 ### 1️⃣ What is an ICO Dawn Raid?
 An ICO dawn raid occurs when the UK’s data protection regulator, the **ICO**, inspects a company’s premises to verify compliance with the **UK GDPR** and **Data Protection Act 2018**.  
@@ -39,14 +39,14 @@ If a dawn raid occurs:
 
 ---
 
-## 💡 Key Learnings
+##  Key Learnings
 - Understand how regulators exercise investigatory powers.  
 - Learn the balance between cooperation and protecting confidential data.  
 - Importance of **preparedness and documentation**.
 
 ---
 
-## 🌍 Application in Kenya
+##  Application in Kenya
 Under Kenya’s **Data Protection Act (2019)**, the **Office of the Data Protection Commissioner (ODPC)** has similar inspection powers.  
 Companies in Kenya should:
 - Prepare internal dawn raid policies.  
